@@ -10,5 +10,5 @@ it is currently designed to get the list of extensions then loop through them di
 
 ## System Status
 
-The [SystemStatus.ps1](https://github.com/AaronFalzon/3CX-PowerShell/blob/main/SystemStatus.ps1) script will present the user with all the information on the dashboard of 3CX.
+The [SystemStatus.ps1](https://github.com/AaronFalzon/3CX-PowerShell/blob/main/SystemStatus.ps1) script will return all the information on the dashboard of 3CX.
 
